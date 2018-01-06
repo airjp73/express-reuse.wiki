@@ -1,5 +1,3 @@
-# Customization Options
-
 There are a couple ways to customize `express-reuse`. These are:
 
 * [Using the `options` object](#options-object)
