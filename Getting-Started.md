@@ -1,4 +1,3 @@
-##  Getting Started
 The simplest way to use `express-reuse` is to install a strategy. For now, let's use [`express-reuse-local-login`](https://github.com/airjp73/express-reuse-local-login).
 
 ```
