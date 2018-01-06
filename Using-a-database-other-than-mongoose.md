@@ -1,5 +1,3 @@
-## Using a custom database module
-
 If you're not using `mongoose` there's no problem. `express-reuse` makes it easy to drop in a custom database access module. If you already have a database module to use, you simply:
 
 ```javascript
