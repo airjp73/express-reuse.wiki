@@ -4,7 +4,7 @@ If you're not using `mongoose` there's no problem. `express-reuse` makes it easy
 expressReuse.useDatabase( /* your database module */ )
 ```
 
-Note: `useDatabase` checks for compatibility with pre-made strategies. If you're not using any pre-made strategies and what to completely change the structure of the database module, then you need to use:
+Note: `useDatabase` checks for compatibility with pre-made strategies. If you're not using any pre-made strategies and want to completely change the structure of the database module, then you need to use:
 
 ```javascript
 expressReuse.useModule({
