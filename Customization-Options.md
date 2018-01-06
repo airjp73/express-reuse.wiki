@@ -1,3 +1,5 @@
+# Customization Options
+
 There are a couple ways to customize `express-reuse`. These are:
 
 * [Using the `options` object](#options-object)
@@ -6,7 +8,7 @@ There are a couple ways to customize `express-reuse`. These are:
 
 ## Options object
 
-This is the simplest way to customize `express-reuse`, but it's also the least powerful. The options object get's passed to `express-reuse` here:
+This is the simplest way to customize `express-reuse`, but it's also the least powerful. The options object gets passed to `express-reuse` here:
 
 ```javascript
 app.use("/auth", expressReuse({
